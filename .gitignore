@@ -1,0 +1,23 @@
+﻿# Node.js
+node_modules/
+npm-debug.log*
+dist/
+build/
+
+# Laravel
+backend-laravel/vendor/
+backend-laravel/storage/logs/*
+backend-laravel/bootstrap/cache/*.php
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

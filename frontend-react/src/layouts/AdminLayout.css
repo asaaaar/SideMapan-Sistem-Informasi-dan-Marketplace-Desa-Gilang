@@ -1,0 +1,440 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   SIDEMAPAN COLOR PALETTE
+========================================= */
+
+:root {
+    --burgundy-dark: #4E2632;
+    --burgundy-main: #713747;
+    --burgundy-medium: #965C68;
+
+    --sage: #789477;
+    --sage-light: #EAF0E8;
+
+    --mustard: #E8A64A;
+    --mustard-light: #FFF2D9;
+
+    --blush: #F4E5E7;
+    --blush-light: #F9F0EF;
+
+    --cream: #FFF9F5;
+    --cream-dark: #F5EDE7;
+
+    --text-dark: #49343A;
+    --text-muted: #947D83;
+
+    --white: #FFFFFF;
+    --border-color: #EADBDD;
+
+    --shadow-color: rgba(78, 38, 50, 0.07);
+}
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+.admin-layout {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    background: var(--cream);
+    font-family: 'Inter', sans-serif;
+    color: var(--text-dark);
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.admin-sidebar {
+    width: 260px;
+    height: 100vh;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 25px 18px;
+
+    background: var(--white);
+    color: var(--text-dark);
+
+    border-right: 1px solid var(--border-color);
+
+    overflow-y: auto;
+
+    box-shadow: 5px 0 25px var(--shadow-color);
+}
+
+/* BRAND */
+
+.sidebar-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+
+    padding: 10px 8px 28px;
+}
+
+.sidebar-logo {
+    width: 180px;
+    height: 75px;
+
+    object-fit: contain;
+    object-position: left center;
+
+    display: block;
+}
+
+.sidebar-subtitle {
+    margin-top: 2px;
+    padding-left: 5px;
+
+    color: var(--burgundy-medium);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* LABEL */
+
+.sidebar-label {
+    padding: 0 12px;
+    margin-bottom: 13px;
+
+    color: var(--sage);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+/* MENU */
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 13px;
+
+    border-radius: 12px;
+
+    color: #65545A;
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: all 0.25s ease;
+}
+
+.sidebar-link:hover {
+    background: var(--sage-light);
+    color: #587357;
+
+    transform: translateX(3px);
+}
+
+.sidebar-link.active {
+    background: var(--blush);
+    color: var(--burgundy-main);
+
+    font-weight: 700;
+
+    box-shadow: inset 3px 0 0 var(--mustard);
+}
+
+.menu-icon {
+    width: 22px;
+    min-width: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--sage);
+}
+
+.sidebar-link.active .menu-icon {
+    color: var(--burgundy-main);
+}
+
+/* =========================================
+   USER SIDEBAR
+========================================= */
+
+.sidebar-bottom {
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.sidebar-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 14px 8px;
+
+    border-top: 1px solid var(--border-color);
+}
+
+.user-avatar,
+.profile-avatar {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: var(--mustard-light);
+    color: var(--burgundy-main);
+
+    font-weight: 800;
+}
+
+.sidebar-user-info {
+    min-width: 0;
+}
+
+.sidebar-user strong {
+    display: block;
+    max-width: 155px;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    color: var(--text-dark);
+    font-size: 12px;
+}
+
+.sidebar-user span {
+    display: block;
+    margin-top: 3px;
+
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+/* LOGOUT */
+
+.logout-button {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #EADBDD;
+    border-radius: 11px;
+
+    background: var(--blush-light);
+
+    color: var(--burgundy-main);
+    cursor: pointer;
+    text-align: left;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: all 0.25s ease;
+}
+
+.logout-button:hover {
+    background: var(--burgundy-main);
+    border-color: var(--burgundy-main);
+    color: var(--white);
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.admin-main {
+    min-height: 100vh;
+    width: calc(100% - 260px);
+    min-width: 0;
+
+    margin-left: 260px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-content {
+    min-height: 100vh;
+    width: 100%;
+    max-width: none;
+
+    flex: 1;
+
+    padding: 28px 30px;
+
+    background: var(--cream);
+}
+
+.admin-content > * {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+}
+
+/* =========================================
+   MOBILE MENU BAR
+========================================= */
+
+.mobile-menu-bar {
+    display: none;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 65px;
+
+    padding: 0 20px;
+
+    background: var(--white);
+    border-bottom: 1px solid var(--border-color);
+
+    color: var(--burgundy-dark);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.sidebar-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    background: var(--sage-light);
+    color: #587357;
+
+    width: 39px;
+    height: 39px;
+
+    flex-shrink: 0;
+
+    border-radius: 11px;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.sidebar-toggle:hover {
+    background: var(--sage);
+    color: var(--white);
+}
+
+.sidebar-overlay {
+    display: none;
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .admin-sidebar {
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+
+    .admin-sidebar.show {
+        transform: translateX(0);
+    }
+
+    .admin-main {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .mobile-menu-bar {
+        display: flex;
+    }
+
+    .sidebar-toggle {
+        display: flex;
+    }
+
+    .sidebar-overlay {
+        display: block;
+
+        position: fixed;
+        inset: 0;
+        z-index: 950;
+
+        background: rgba(45, 20, 28, 0.42);
+        backdrop-filter: blur(3px);
+    }
+
+    .admin-content {
+        padding: 25px 22px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .admin-sidebar {
+        width: 270px;
+    }
+
+    .admin-content {
+        padding: 18px 13px;
+    }
+
+    .mobile-menu-bar {
+        padding: 0 14px;
+        gap: 10px;
+        min-height: 65px;
+    }
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+.admin-sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.admin-sidebar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.admin-sidebar::-webkit-scrollbar-thumb {
+    background: #E7D9D8;
+    border-radius: 10px;
+}
+
+.admin-sidebar::-webkit-scrollbar-thumb:hover {
+    background: var(--burgundy-light);
+}

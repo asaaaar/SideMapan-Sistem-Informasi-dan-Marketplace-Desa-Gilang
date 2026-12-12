@@ -1,0 +1,1070 @@
+/* =========================================
+   MANAJEMEN KATEGORI - SIDEMAPAN
+   Theme: Burgundy, Cream, White
+========================================= */
+
+.kategori-page {
+    width: 100%;
+    min-height: 100%;
+    padding: 4px 0 30px;
+    color: #3e3033;
+    font-family: inherit;
+}
+
+/* HEADER */
+
+.kategori-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.kategori-header-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.kategori-header-icon {
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: #743b49;
+    background: #f2e4e2;
+    border-radius: 16px;
+}
+
+.kategori-header h1 {
+    margin: 0 0 6px;
+    color: #4e2632;
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+}
+
+.kategori-header p {
+    margin: 0;
+    color: #918286;
+    font-size: 13px;
+}
+
+.kategori-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.kategori-refresh-btn,
+.kategori-add-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 16px;
+    border-radius: 11px;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.kategori-refresh-btn {
+    color: #743b49;
+    background: #ffffff;
+    border: 1px solid #eee3e2;
+}
+
+.kategori-refresh-btn:hover:not(:disabled) {
+    background: #f8eeee;
+    border-color: #d9bfc2;
+}
+
+.kategori-add-btn {
+    color: #ffffff;
+    background: #743b49;
+    border: 1px solid #743b49;
+    box-shadow: 0 3px 8px rgba(78, 38, 50, 0.13);
+}
+
+.kategori-add-btn:hover:not(:disabled) {
+    background: #4e2632;
+    border-color: #4e2632;
+    transform: translateY(-1px);
+}
+
+.kategori-refresh-btn:disabled,
+.kategori-add-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ALERT */
+
+.kategori-alert {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    border-radius: 11px;
+    font-size: 13px;
+    font-weight: 550;
+}
+
+.kategori-alert span {
+    flex: 1;
+    white-space: pre-line;
+}
+
+.kategori-alert button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.kategori-alert-success {
+    color: #276a43;
+    background: #eaf7ed;
+    border: 1px solid #cdebd4;
+}
+
+.kategori-alert-success button {
+    color: #276a43;
+}
+
+.kategori-alert-danger {
+    color: #a53e3e;
+    background: #fff0ef;
+    border: 1px solid #f3d1cf;
+}
+
+.kategori-alert-danger button {
+    color: #a53e3e;
+}
+
+/* SUMMARY CARDS */
+
+.kategori-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.kategori-summary-card {
+    padding: 20px;
+    border: 1px solid #eee3e2;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(78, 38, 50, 0.035);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kategori-summary-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(78, 38, 50, 0.07);
+}
+
+.kategori-summary-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.kategori-summary-content p {
+    margin: 0 0 9px;
+    color: #918286;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.kategori-summary-content h2 {
+    margin: 0 0 5px;
+    color: #4e2632;
+    font-size: 29px;
+    font-weight: 800;
+}
+
+.kategori-summary-content span {
+    color: #a18f93;
+    font-size: 10px;
+}
+
+.kategori-summary-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 14px;
+}
+
+.summary-total {
+    background: linear-gradient(135deg, #fff, #f8eeee);
+}
+
+.summary-total .kategori-summary-icon {
+    color: #743b49;
+    background: #f2e4e2;
+}
+
+.summary-active {
+    background: linear-gradient(135deg, #fff, #edf6ef);
+}
+
+.summary-active .kategori-summary-icon {
+    color: #348456;
+    background: #dcefe1;
+}
+
+.summary-inactive {
+    background: linear-gradient(135deg, #fff, #fff0ef);
+}
+
+.summary-inactive .kategori-summary-icon {
+    color: #c65c56;
+    background: #ffe1de;
+}
+
+.summary-products {
+    background: linear-gradient(135deg, #fff, #faf4e9);
+}
+
+.summary-products .kategori-summary-icon {
+    color: #a47a3e;
+    background: #f5ead4;
+}
+
+/* TABLE CARD */
+
+.kategori-table-card {
+    overflow: hidden;
+    border: 1px solid #eee3e2;
+    border-radius: 17px;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(78, 38, 50, 0.045);
+}
+
+.kategori-table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 22px 23px;
+    border-bottom: 1px solid #eee3e2;
+}
+
+.kategori-table-header h3 {
+    margin: 0 0 6px;
+    color: #4e2632;
+    font-size: 16px;
+    font-weight: 750;
+}
+
+.kategori-table-header p {
+    margin: 0;
+    color: #918286;
+    font-size: 12px;
+}
+
+.kategori-total-badge {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 12px;
+    border-radius: 9px;
+    color: #743b49;
+    background: #f8eeee;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* TOOLBAR */
+
+.kategori-toolbar {
+    display: flex;
+    align-items: center;
+    padding: 17px 23px;
+    border-bottom: 1px solid #eee3e2;
+    background: #fcfaf8;
+}
+
+.kategori-search {
+    width: 100%;
+    max-width: 400px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 13px;
+    border: 1px solid #e9dede;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #a18e92;
+    transition: all 0.2s ease;
+}
+
+.kategori-search:focus-within {
+    border-color: #965c68;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(150, 92, 104, 0.09);
+}
+
+.kategori-search input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #3e3033;
+    font-size: 12px;
+}
+
+.kategori-search input::placeholder {
+    color: #aa9b9e;
+}
+
+/* TABLE */
+
+.kategori-table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.kategori-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.kategori-table thead {
+    background: #faf7f2;
+}
+
+.kategori-table th {
+    padding: 15px 17px;
+    color: #806d72;
+    font-size: 11px;
+    font-weight: 750;
+    white-space: nowrap;
+    border-bottom: 1px solid #eee3e2;
+}
+
+.kategori-table td {
+    padding: 15px 17px;
+    color: #75666a;
+    font-size: 12px;
+    border-bottom: 1px solid #f1e9e7;
+    vertical-align: middle;
+}
+
+.kategori-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.kategori-table tbody tr:hover {
+    background: #fdf9f8;
+}
+
+.kategori-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.kategori-number {
+    color: #a18e92 !important;
+    font-weight: 650;
+}
+
+/* CATEGORY NAME */
+
+.kategori-name {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 160px;
+}
+
+.kategori-avatar {
+    width: 39px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 11px;
+    color: #743b49;
+    background: #f2e4e2;
+}
+
+.kategori-name strong {
+    display: block;
+    color: #4e2632;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.kategori-name span {
+    display: block;
+    margin-top: 5px;
+    color: #a18e92;
+    font-size: 10px;
+}
+
+/* DESCRIPTION */
+
+.kategori-description {
+    max-width: 260px;
+    color: #75666a;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.kategori-no-description {
+    color: #aa9b9e;
+    font-style: italic;
+}
+
+/* PRODUCT COUNT */
+
+.kategori-product-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 10px;
+    border-radius: 8px;
+    color: #743b49;
+    background: #f8eeee;
+    white-space: nowrap;
+}
+
+.kategori-product-count svg {
+    color: #965c68;
+}
+
+.kategori-product-count strong {
+    font-size: 12px;
+}
+
+.kategori-product-count span {
+    font-size: 10px;
+}
+
+/* STATUS */
+
+.kategori-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 10px;
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.kategori-status > span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+}
+
+.kategori-status-active {
+    color: #347b4e;
+    background: #eaf6ed;
+}
+
+.kategori-status-active > span {
+    background: #42a665;
+}
+
+.kategori-status-inactive {
+    color: #b75b55;
+    background: #fff0ee;
+}
+
+.kategori-status-inactive > span {
+    background: #d86b63;
+}
+
+/* ACTIONS */
+
+.kategori-actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.kategori-actions button {
+    width: 33px;
+    height: 33px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.kategori-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.kategori-action-edit {
+    color: #743b49;
+    background: #f8eeee;
+    border-color: #eee0e1 !important;
+}
+
+.kategori-action-edit:hover:not(:disabled) {
+    color: #ffffff;
+    background: #743b49;
+}
+
+.kategori-action-toggle {
+    color: #b17b2d;
+    background: #fff7e9;
+    border-color: #f5e8ca !important;
+}
+
+.kategori-action-toggle:hover:not(:disabled) {
+    color: #ffffff;
+    background: #c18b39;
+}
+
+.kategori-action-activate {
+    color: #347b4e;
+    background: #eaf6ed;
+    border-color: #d6ebda !important;
+}
+
+.kategori-action-activate:hover:not(:disabled) {
+    color: #ffffff;
+    background: #368456;
+}
+
+.kategori-action-delete {
+    color: #c25c57;
+    background: #fff2f0;
+    border-color: #f5dedb !important;
+}
+
+.kategori-action-delete:hover:not(:disabled) {
+    color: #ffffff;
+    background: #ca5d57;
+}
+
+/* TABLE FOOTER */
+
+.kategori-table-footer {
+    padding: 15px 22px;
+    border-top: 1px solid #eee3e2;
+    background: #fcfaf8;
+    color: #918286;
+    font-size: 11px;
+}
+
+.kategori-table-footer strong {
+    color: #743b49;
+}
+
+/* EMPTY / LOADING */
+
+.kategori-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 65px 20px;
+    text-align: center;
+    color: #965c68;
+}
+
+.kategori-state h3 {
+    margin: 15px 0 7px;
+    color: #4e2632;
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.kategori-state p {
+    margin: 0;
+    color: #918286;
+    font-size: 12px;
+}
+
+.kategori-empty-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    color: #743b49;
+    background: #f8eeee;
+}
+
+.kategori-empty-btn {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 18px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 9px;
+    color: #ffffff;
+    background: #743b49;
+    font-size: 11px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.kategori-empty-btn:hover {
+    background: #4e2632;
+}
+
+/* MODAL */
+
+.kategori-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(45, 25, 31, 0.48);
+    backdrop-filter: blur(4px);
+    animation: kategori-fade-in 0.2s ease;
+}
+
+.kategori-modal-content {
+    width: 100%;
+    max-width: 510px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border: 1px solid #eee3e2;
+    border-radius: 19px;
+    background: #ffffff;
+    box-shadow: 0 20px 60px rgba(78, 38, 50, 0.18);
+    animation: kategori-modal-in 0.25s ease;
+}
+
+/* MODAL HEADER */
+
+.kategori-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 22px 24px;
+    border-bottom: 1px solid #eee3e2;
+}
+
+.kategori-modal-title {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.kategori-modal-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 13px;
+    color: #743b49;
+    background: #f2e4e2;
+}
+
+.kategori-modal-header h2 {
+    margin: 0 0 5px;
+    color: #4e2632;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.kategori-modal-header p {
+    margin: 0;
+    color: #918286;
+    font-size: 11px;
+}
+
+.kategori-modal-close {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 9px;
+    color: #918286;
+    background: #f8eeee;
+    cursor: pointer;
+}
+
+.kategori-modal-close:hover:not(:disabled) {
+    color: #c25454;
+    background: #fff0ef;
+}
+
+/* FORM */
+
+.kategori-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px;
+}
+
+.kategori-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.kategori-form-group label {
+    color: #61434b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.kategori-form-group label > span {
+    margin-left: 4px;
+    color: #d45b55;
+}
+
+.kategori-input-wrapper,
+.kategori-textarea-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 13px;
+    border: 1px solid #e9dede;
+    border-radius: 10px;
+    background: #fcfaf8;
+    color: #a18e92;
+    transition: all 0.2s ease;
+}
+
+.kategori-input-wrapper:focus-within,
+.kategori-textarea-wrapper:focus-within {
+    border-color: #965c68;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(150, 92, 104, 0.09);
+}
+
+.kategori-input-wrapper {
+    align-items: center;
+}
+
+.kategori-input-wrapper svg,
+.kategori-textarea-wrapper svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.kategori-input-wrapper input,
+.kategori-textarea-wrapper textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #3e3033;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.kategori-input-wrapper input::placeholder,
+.kategori-textarea-wrapper textarea::placeholder {
+    color: #aa9b9e;
+}
+
+.kategori-textarea-wrapper textarea {
+    min-height: 95px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+/* ACTIVE CHECKBOX */
+
+.kategori-active-option {
+    padding: 14px;
+    border: 1px solid #eee3e2;
+    border-radius: 11px;
+    background: #fcfaf8;
+}
+
+.kategori-active-option label {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    cursor: pointer;
+}
+
+.kategori-active-option input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.kategori-custom-check {
+    width: 21px;
+    height: 21px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 1px solid #d9c9cb;
+    border-radius: 6px;
+    color: transparent;
+    background: #ffffff;
+    transition: all 0.2s ease;
+}
+
+.kategori-active-option input:checked + .kategori-custom-check {
+    color: #ffffff;
+    border-color: #743b49;
+    background: #743b49;
+}
+
+.kategori-active-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.kategori-active-text strong {
+    color: #61434b;
+    font-size: 12px;
+}
+
+.kategori-active-text small {
+    color: #918286;
+    font-size: 10px;
+}
+
+/* MODAL ACTIONS */
+
+.kategori-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 17px;
+    border-top: 1px solid #eee3e2;
+}
+
+.kategori-modal-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 105px;
+    padding: 11px 15px;
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.kategori-modal-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.kategori-cancel-btn {
+    color: #75666a;
+    background: #f8eeee;
+    border: 1px solid #eee3e2;
+}
+
+.kategori-cancel-btn:hover:not(:disabled) {
+    background: #f2e4e2;
+}
+
+.kategori-save-btn {
+    color: #ffffff;
+    background: #743b49;
+    border: 1px solid #743b49;
+}
+
+.kategori-save-btn:hover:not(:disabled) {
+    background: #4e2632;
+}
+
+/* ANIMATION */
+
+.kategori-spin {
+    animation: kategori-spin 1s linear infinite;
+}
+
+@keyframes kategori-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes kategori-fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes kategori-modal-in {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+    .kategori-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .kategori-table {
+        min-width: 850px;
+    }
+}
+
+@media (max-width: 768px) {
+    .kategori-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .kategori-header-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .kategori-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .kategori-table-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .kategori-toolbar {
+        padding: 15px;
+    }
+
+    .kategori-search {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .kategori-header h1 {
+        font-size: 21px;
+    }
+
+    .kategori-header p {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .kategori-header-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .kategori-refresh-btn,
+    .kategori-add-btn {
+        padding: 10px 8px;
+        font-size: 10px;
+    }
+
+    .kategori-summary-grid {
+        gap: 10px;
+    }
+
+    .kategori-summary-card {
+        padding: 14px;
+    }
+
+    .kategori-summary-content {
+        align-items: flex-start;
+    }
+
+    .kategori-summary-content p {
+        font-size: 10px;
+    }
+
+    .kategori-summary-content h2 {
+        font-size: 24px;
+    }
+
+    .kategori-summary-content span {
+        font-size: 9px;
+    }
+
+    .kategori-summary-icon {
+        width: 37px;
+        height: 37px;
+    }
+
+    .kategori-summary-icon svg {
+        width: 19px;
+        height: 19px;
+    }
+
+    .kategori-modal-overlay {
+        padding: 12px;
+    }
+
+    .kategori-modal-header {
+        padding: 18px;
+    }
+
+    .kategori-form {
+        padding: 18px;
+    }
+
+    .kategori-modal-header h2 {
+        font-size: 15px;
+    }
+
+    .kategori-modal-header p {
+        font-size: 10px;
+    }
+
+    .kategori-modal-actions button {
+        min-width: 0;
+        flex: 1;
+    }
+}

@@ -1,0 +1,725 @@
+* {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   COLOR PALETTE
+========================================= */
+
+:root {
+    --burgundy-dark: #4e2632;
+    --burgundy-main: #743b49;
+    --burgundy-medium: #965c68;
+    --burgundy-light: #c78d91;
+
+    --blush: #f2e4e2;
+    --blush-light: #f8eeee;
+
+    --cream: #faf7f2;
+    --cream-dark: #f3ede7;
+
+    --text-dark: #3e3033;
+    --text-muted: #918286;
+
+    --white: #ffffff;
+
+    --border-color: #eee3e2;
+    --shadow-color: rgba(78, 38, 50, 0.08);
+}
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+.pembeli-layout {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+
+    background: var(--cream);
+    color: var(--text-dark);
+
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.pembeli-sidebar {
+    width: 260px;
+    height: 100vh;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 25px 18px;
+
+    background: linear-gradient(
+        165deg,
+        #854957 0%,
+        #743b49 48%,
+        #4e2632 100%
+    );
+
+    color: white;
+    overflow-y: auto;
+
+    box-shadow: 5px 0 25px rgba(78, 38, 50, 0.10);
+
+    transition: transform 0.3s ease;
+}
+
+/* =========================================
+   BRAND
+========================================= */
+
+.pembeli-sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 0 8px 30px;
+
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.pembeli-brand-icon {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    background: transparent;
+    border-radius: 0;
+    box-shadow: none;
+
+    color: var(--burgundy-main);
+}
+
+.pembeli-sidebar-logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    display: block;
+}
+
+.pembeli-brand-text {
+    min-width: 0;
+}
+
+.pembeli-brand-text h2 {
+    margin: 0;
+
+    color: white;
+
+    font-size: 21px;
+    font-weight: 750;
+    letter-spacing: 0.3px;
+}
+
+.pembeli-brand-text span {
+    display: block;
+    margin-top: 3px;
+
+    color: #f0dadd;
+    font-size: 12px;
+}
+
+.pembeli-close-sidebar {
+    display: none;
+
+    margin-left: auto;
+    padding: 6px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: transparent;
+    color: white;
+
+    cursor: pointer;
+}
+
+/* =========================================
+   MENU
+========================================= */
+
+.pembeli-menu-wrapper {
+    flex: 1;
+    padding-top: 25px;
+    overflow-y: auto;
+}
+
+.pembeli-menu-label {
+    display: block;
+
+    padding: 0 12px;
+    margin-bottom: 13px;
+
+    color: #e5c6cc;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.pembeli-sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.pembeli-menu-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    min-height: 46px;
+    padding: 12px 13px;
+
+    border-radius: 12px;
+
+    color: #f3e8ea;
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    transition: all 0.25s ease;
+}
+
+.pembeli-menu-icon {
+    width: 22px;
+    min-width: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pembeli-menu-link:hover {
+    background: rgba(255,255,255,0.13);
+    color: white;
+
+    transform: translateX(3px);
+}
+
+.pembeli-menu-link.active {
+    background: linear-gradient(
+        110deg,
+        #fff5f3,
+        #f2e0e0
+    );
+
+    color: var(--burgundy-main);
+    font-weight: 700;
+
+    box-shadow: 0 5px 15px rgba(30,10,17,0.15);
+}
+
+.pembeli-menu-link.active svg {
+    color: var(--burgundy-main);
+}
+
+.pembeli-menu-arrow {
+    margin-left: auto;
+}
+
+/* =========================================
+   SIDEBAR BOTTOM
+========================================= */
+
+.pembeli-sidebar-bottom {
+    margin-top: auto;
+    padding-top: 25px;
+}
+
+.pembeli-sidebar-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 14px 8px;
+
+    border-top: 1px solid rgba(255,255,255,0.17);
+}
+
+.pembeli-profile-avatar {
+    width: 37px;
+    height: 37px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #fff7f3,
+        #edced2
+    );
+
+    color: var(--burgundy-main);
+}
+
+.pembeli-profile-info {
+    min-width: 0;
+}
+
+.pembeli-profile-info strong {
+    display: block;
+
+    color: white;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.pembeli-profile-info span {
+    display: block;
+    margin-top: 3px;
+
+    color: #e5cbd0;
+    font-size: 11px;
+}
+
+/* =========================================
+   LOGOUT
+========================================= */
+
+.pembeli-logout-button {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid rgba(255,255,255,0.23);
+    border-radius: 11px;
+
+    background: rgba(255,255,255,0.06);
+
+    color: white;
+    cursor: pointer;
+    text-align: left;
+
+    font-size: 13px;
+
+    transition: all 0.25s ease;
+}
+
+.pembeli-logout-button:hover {
+    background: linear-gradient(
+        110deg,
+        #fff0ed,
+        #f2d9d9
+    );
+
+    border-color: transparent;
+    color: var(--burgundy-main);
+}
+
+.pembeli-sidebar-footer {
+    padding-top: 15px;
+
+    color: #e1c2c8;
+
+    text-align: center;
+    font-size: 9px;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.pembeli-main {
+    min-height: 100vh;
+
+    width: calc(100% - 260px);
+    margin-left: 260px;
+
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.pembeli-content {
+    min-height: 100vh;
+    width: 100%;
+
+    flex: 1;
+    min-width: 0;
+
+    padding: 32px 35px;
+
+    background: var(--cream);
+}
+
+/* =========================================
+   OVERLAY
+========================================= */
+
+.pembeli-sidebar-overlay {
+    display: none;
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .pembeli-sidebar {
+        transform: translateX(-100%);
+    }
+
+    .pembeli-sidebar.show {
+        transform: translateX(0);
+    }
+
+    .pembeli-main {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .pembeli-close-sidebar {
+        display: flex;
+    }
+
+    .pembeli-sidebar-overlay {
+        display: block;
+
+        position: fixed;
+        inset: 0;
+
+        z-index: 950;
+
+        background: rgba(45,20,28,0.42);
+        backdrop-filter: blur(3px);
+    }
+
+    .pembeli-content {
+        padding: 25px 22px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .pembeli-sidebar {
+        width: 270px;
+    }
+
+    .pembeli-content {
+        padding: 18px 13px;
+        min-height: 100vh;
+    }
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+.pembeli-sidebar::-webkit-scrollbar,
+.pembeli-menu-wrapper::-webkit-scrollbar {
+    width: 5px;
+}
+
+.pembeli-sidebar::-webkit-scrollbar-track,
+.pembeli-menu-wrapper::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.pembeli-sidebar::-webkit-scrollbar-thumb,
+.pembeli-menu-wrapper::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.25);
+    border-radius: 10px;
+}
+
+.pembeli-sidebar::-webkit-scrollbar-thumb:hover,
+.pembeli-menu-wrapper::-webkit-scrollbar-thumb:hover {
+    background: rgba(255,255,255,0.4);
+}
+
+/* =========================================
+   SIDEMAPAN - PEMBELI LIGHT THEME
+========================================= */
+
+:root {
+    --burgundy-dark: #4E2632;
+    --burgundy-main: #713747;
+    --burgundy-medium: #965C68;
+
+    --sage: #789477;
+    --sage-light: #EAF0E8;
+
+    --mustard: #E8A64A;
+    --mustard-light: #FFF2D9;
+
+    --blush: #F4E5E7;
+    --blush-light: #F9F0EF;
+
+    --cream: #FFF9F5;
+    --cream-dark: #F5EDE7;
+
+    --text-dark: #49343A;
+    --text-muted: #947D83;
+
+    --white: #FFFFFF;
+    --border-color: #EADBDD;
+}
+
+/* SIDEBAR */
+
+.pembeli-sidebar {
+    background: var(--white);
+    color: var(--text-dark);
+    border-right: 1px solid var(--border-color);
+    box-shadow: 5px 0 25px rgba(78, 38, 50, 0.07);
+}
+
+/* BRAND */
+
+.pembeli-sidebar-brand {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.pembeli-brand-icon {
+    background: var(--blush);
+    color: var(--burgundy-main);
+    box-shadow: none;
+}
+
+.pembeli-brand-text h2 {
+    color: var(--burgundy-main);
+}
+
+.pembeli-brand-text span {
+    color: var(--text-muted);
+}
+
+.pembeli-close-sidebar {
+    color: var(--burgundy-main);
+}
+
+/* MENU LABEL */
+
+.pembeli-menu-label {
+    color: var(--sage);
+}
+
+/* MENU LINK */
+
+.pembeli-menu-link {
+    color: #65545A;
+    font-weight: 600;
+}
+
+.pembeli-menu-icon {
+    color: var(--sage);
+}
+
+.pembeli-menu-link:hover {
+    background: var(--sage-light);
+    color: #587357;
+    transform: translateX(3px);
+}
+
+.pembeli-menu-link.active {
+    background: var(--blush);
+    color: var(--burgundy-main);
+    font-weight: 700;
+    box-shadow: inset 3px 0 0 var(--mustard);
+}
+
+.pembeli-menu-link.active svg {
+    color: var(--burgundy-main);
+}
+
+/* SIDEBAR PROFILE */
+
+.pembeli-sidebar-profile {
+    border-top: 1px solid var(--border-color);
+}
+
+.pembeli-profile-avatar {
+    background: var(--mustard-light);
+    color: var(--burgundy-main);
+}
+
+.pembeli-profile-info strong {
+    color: var(--text-dark);
+}
+
+.pembeli-profile-info span {
+    color: var(--text-muted);
+}
+
+/* LOGOUT */
+
+.pembeli-logout-button {
+    background: var(--blush-light);
+    border: 1px solid var(--border-color);
+    color: var(--burgundy-main);
+    font-weight: 600;
+}
+
+.pembeli-logout-button:hover {
+    background: var(--burgundy-main);
+    border-color: var(--burgundy-main);
+    color: var(--white);
+}
+
+/* FOOTER */
+
+.pembeli-sidebar-footer {
+    color: var(--text-muted);
+}
+
+/* MAIN CONTENT */
+
+.pembeli-layout {
+    background: var(--cream);
+    color: var(--text-dark);
+}
+
+.pembeli-content {
+    background: var(--cream);
+}
+
+/* MOBILE OVERLAY */
+
+@media (max-width: 900px) {
+    .pembeli-sidebar-overlay {
+        background: rgba(45, 20, 28, 0.35);
+        backdrop-filter: blur(3px);
+    }
+}
+
+/* SCROLLBAR */
+
+.pembeli-sidebar::-webkit-scrollbar-thumb,
+.pembeli-menu-wrapper::-webkit-scrollbar-thumb {
+    background: #E7D9D8;
+}
+
+.pembeli-sidebar::-webkit-scrollbar-thumb:hover,
+.pembeli-menu-wrapper::-webkit-scrollbar-thumb:hover {
+    background: var(--burgundy-medium);
+}
+.pembeli-sidebar-brand .pembeli-brand-icon {
+    width: 60px !important;
+    height: 60px !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.pembeli-sidebar-brand .pembeli-sidebar-logo {
+    width: 60px !important;
+    height: 60px !important;
+    object-fit: contain;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+/* BRAND LOGO DI ATAS, TULISAN DI BAWAH */
+
+/* BRAND - POSISI LEBIH KE ATAS */
+
+/* BRAND PEMBELI - MODEL SIDEBAR ADMIN */
+
+.pembeli-sidebar-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 10px;
+
+    position: relative;
+    width: 100%;
+    padding: 0 5px 25px;
+    margin-top: 0;
+
+    text-align: left;
+}
+
+.pembeli-sidebar-brand .pembeli-brand-icon {
+    width: 220px !important;
+    height: 105px !important;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding: 0 !important;
+    margin: 0;
+
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+.pembeli-sidebar-brand .pembeli-sidebar-logo {
+    width: 220px !important;
+    height: 105px !important;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.pembeli-brand-text {
+    width: 100%;
+    text-align: left;
+    margin-top: 0;
+}
+
+.pembeli-brand-text h2 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 800;
+    color: var(--burgundy-main);
+}
+
+.pembeli-brand-text span {
+    display: block;
+    margin-top: 3px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.pembeli-close-sidebar {
+    position: absolute;
+    top: 0;
+    right: 0;
+}

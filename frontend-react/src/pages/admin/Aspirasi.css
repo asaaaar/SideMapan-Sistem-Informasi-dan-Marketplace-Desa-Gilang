@@ -1,0 +1,937 @@
+/* =========================================
+   ASPIRASI - SIDEMAPAN
+   Theme: Burgundy, Cream, White
+========================================= */
+
+.aspirasi-container {
+    width: 100%;
+    padding: 10px 0;
+    color: #3e3033;
+}
+
+/* =================================
+   HEADER
+================================= */
+.aspirasi-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.aspirasi-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.aspirasi-heading-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: #f2e4e2;
+    color: #743b49;
+}
+
+.aspirasi-header h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #4e2632;
+    margin: 0 0 6px;
+}
+
+.aspirasi-header p {
+    color: #918286;
+    font-size: 14px;
+    margin: 0;
+}
+
+.aspirasi-refresh-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 17px;
+    border: none;
+    border-radius: 9px;
+    background: #743b49;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+    white-space: nowrap;
+}
+
+.aspirasi-refresh-btn:hover:not(:disabled) {
+    background: #4e2632;
+    transform: translateY(-1px);
+}
+
+.aspirasi-refresh-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =================================
+   ANIMATION
+================================= */
+.aspirasi-spinning {
+    animation: aspirasi-spin 1s linear infinite;
+}
+
+@keyframes aspirasi-spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* =================================
+   FILTER CARD
+================================= */
+.aspirasi-filter {
+    background: #ffffff;
+    border: 1px solid #eee3e2;
+    border-radius: 14px;
+    padding: 21px;
+    margin-bottom: 23px;
+    box-shadow: 0 3px 12px rgba(78, 38, 50, 0.05);
+}
+
+.aspirasi-filter-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.aspirasi-filter-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #f8eeee;
+    color: #743b49;
+}
+
+.aspirasi-filter-heading h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #4e2632;
+    margin: 0 0 4px;
+}
+
+.aspirasi-filter-heading p {
+    font-size: 12px;
+    color: #918286;
+    margin: 0;
+}
+
+.aspirasi-filter-content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.aspirasi-filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.aspirasi-filter-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #6e5159;
+}
+
+.aspirasi-filter-group select {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #e5d7d7;
+    border-radius: 9px;
+    outline: none;
+    background: #ffffff;
+    color: #3e3033;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.aspirasi-filter-group select:focus {
+    border-color: #965c68;
+    box-shadow: 0 0 0 3px rgba(150, 92, 104, 0.12);
+}
+
+/* =================================
+   ERROR
+================================= */
+.aspirasi-error {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 17px;
+    margin-bottom: 20px;
+    border: 1px solid #f0caca;
+    border-radius: 10px;
+    background: #fff3f3;
+    color: #bd4242;
+    font-size: 13px;
+}
+
+.aspirasi-error span {
+    flex: 1;
+}
+
+.aspirasi-error button {
+    border: none;
+    border-radius: 7px;
+    padding: 8px 13px;
+    background: #bd4242;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.aspirasi-error button:hover {
+    background: #a83232;
+}
+
+/* =================================
+   TABLE WRAPPER
+================================= */
+.aspirasi-table-wrapper {
+    background: #ffffff;
+    border: 1px solid #eee3e2;
+    border-radius: 14px;
+    padding: 21px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(78, 38, 50, 0.05);
+}
+
+.aspirasi-table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.aspirasi-table-header h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #4e2632;
+    margin: 0 0 5px;
+}
+
+.aspirasi-table-header p {
+    font-size: 12px;
+    color: #918286;
+    margin: 0;
+}
+
+.aspirasi-total {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #f8eeee;
+    color: #743b49;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* =================================
+   TABLE
+================================= */
+.aspirasi-table-scroll {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.aspirasi-table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+}
+
+.aspirasi-table thead th {
+    background: #f8eeee;
+    color: #743b49;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+    padding: 14px 13px;
+    white-space: nowrap;
+    border-bottom: 1px solid #eee3e2;
+}
+
+.aspirasi-table thead th:first-child {
+    border-radius: 8px 0 0 0;
+}
+
+.aspirasi-table thead th:last-child {
+    border-radius: 0 8px 0 0;
+}
+
+.aspirasi-table tbody td {
+    padding: 14px 13px;
+    border-bottom: 1px solid #f1e9e7;
+    font-size: 12px;
+    color: #66565a;
+    vertical-align: middle;
+}
+
+.aspirasi-table tbody tr {
+    transition: 0.2s;
+}
+
+.aspirasi-table tbody tr:hover {
+    background: #fcf8f7;
+}
+
+.aspirasi-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.aspirasi-number {
+    color: #918286 !important;
+    font-weight: 600;
+}
+
+.aspirasi-title-cell {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 150px;
+    font-weight: 600;
+    color: #4e2632;
+}
+
+.aspirasi-row-icon {
+    width: 31px;
+    height: 31px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background: #f8eeee;
+    color: #965c68;
+}
+
+.aspirasi-user-cell,
+.aspirasi-date-cell {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+}
+
+.aspirasi-user-cell svg,
+.aspirasi-date-cell svg {
+    color: #a77d85;
+    flex-shrink: 0;
+}
+
+/* =================================
+   JENIS BADGE
+================================= */
+.jenis-badge {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.jenis-aspirasi {
+    background: #f2e4e2;
+    color: #743b49;
+}
+
+.jenis-pengaduan {
+    background: #fff1e5;
+    color: #a65b24;
+}
+
+/* =================================
+   STATUS BADGE
+================================= */
+.aspirasi-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.status-menunggu {
+    background: #fff3d9;
+    color: #9a6b12;
+}
+
+.status-diproses {
+    background: #e4efff;
+    color: #3569a8;
+}
+
+.status-selesai {
+    background: #e0f3e6;
+    color: #287044;
+}
+
+/* =================================
+   DETAIL BUTTON
+================================= */
+.aspirasi-detail-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    background: #f2e4e2;
+    color: #743b49;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+    white-space: nowrap;
+}
+
+.aspirasi-detail-btn:hover {
+    background: #743b49;
+    color: #ffffff;
+}
+
+/* =================================
+   EMPTY STATE
+================================= */
+.aspirasi-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 45px 15px;
+    color: #b69da2;
+    text-align: center;
+}
+
+.aspirasi-empty svg {
+    color: #c78d91;
+}
+
+.aspirasi-empty p {
+    color: #66565a;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.aspirasi-empty span {
+    font-size: 12px;
+    color: #918286;
+}
+
+/* =================================
+   LOADING
+================================= */
+.aspirasi-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 50px 15px;
+    color: #743b49;
+}
+
+.aspirasi-loading p {
+    font-size: 13px;
+    margin: 0;
+}
+
+.aspirasi-loading-modal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 14px;
+    color: #743b49;
+    box-shadow: 0 10px 35px rgba(78, 38, 50, 0.12);
+}
+
+.aspirasi-loading-modal p {
+    margin: 0;
+    font-size: 13px;
+}
+
+/* =================================
+   PAGINATION
+================================= */
+.aspirasi-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid #eee3e2;
+}
+
+.aspirasi-pagination > span {
+    font-size: 12px;
+    color: #918286;
+}
+
+.aspirasi-pagination > span strong {
+    color: #743b49;
+}
+
+.aspirasi-pagination-actions {
+    display: flex;
+    gap: 9px;
+}
+
+.aspirasi-pagination-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 9px 13px;
+    border: 1px solid #e5d7d7;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #743b49;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.aspirasi-pagination-actions button:hover:not(:disabled) {
+    background: #f8eeee;
+    border-color: #c78d91;
+}
+
+.aspirasi-pagination-actions button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* =================================
+   MODAL OVERLAY
+================================= */
+.aspirasi-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(40, 20, 27, 0.58);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-y: auto;
+    backdrop-filter: blur(3px);
+}
+
+/* =================================
+   MODAL
+================================= */
+.aspirasi-modal {
+    background: #ffffff;
+    width: 100%;
+    max-width: 720px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 15px 45px rgba(40, 20, 27, 0.18);
+    animation: aspirasi-modal-show 0.2s ease;
+}
+
+@keyframes aspirasi-modal-show {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =================================
+   MODAL HEADER
+================================= */
+.aspirasi-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    border-bottom: 1px solid #eee3e2;
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+}
+
+.aspirasi-modal-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.aspirasi-modal-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: #f2e4e2;
+    color: #743b49;
+}
+
+.aspirasi-modal-header h2 {
+    font-size: 19px;
+    font-weight: 700;
+    color: #4e2632;
+    margin: 0 0 5px;
+}
+
+.aspirasi-modal-header p {
+    font-size: 12px;
+    color: #918286;
+    margin: 0;
+}
+
+.aspirasi-close-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: none;
+    background: #f8eeee;
+    color: #743b49;
+    width: 35px;
+    height: 35px;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.aspirasi-close-btn:hover {
+    background: #f2e4e2;
+}
+
+/* =================================
+   MODAL CONTENT
+================================= */
+.aspirasi-detail-content {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.aspirasi-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.aspirasi-detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.aspirasi-detail-item label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #743b49;
+}
+
+.aspirasi-detail-item label svg {
+    color: #965c68;
+}
+
+.aspirasi-detail-item p {
+    font-size: 13px;
+    color: #66565a;
+    line-height: 1.6;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.aspirasi-detail-title {
+    font-size: 15px !important;
+    font-weight: 700;
+    color: #4e2632 !important;
+}
+
+.aspirasi-detail-capitalize {
+    text-transform: capitalize;
+}
+
+.aspirasi-isi {
+    background: #faf7f2;
+    border: 1px solid #eee3e2;
+    border-radius: 10px;
+    padding: 15px;
+    white-space: pre-wrap;
+    min-height: 80px;
+}
+
+.aspirasi-detail-item select,
+.aspirasi-detail-item textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 13px;
+    border: 1px solid #e5d7d7;
+    border-radius: 9px;
+    outline: none;
+    color: #3e3033;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.aspirasi-detail-item select:focus,
+.aspirasi-detail-item textarea:focus {
+    border-color: #965c68;
+    box-shadow: 0 0 0 3px rgba(150, 92, 104, 0.12);
+}
+
+.aspirasi-detail-item textarea {
+    resize: vertical;
+    min-height: 110px;
+    line-height: 1.6;
+}
+
+.aspirasi-detail-item small {
+    font-size: 11px;
+    color: #918286;
+}
+
+/* =================================
+   ADMIN INFO
+================================= */
+.aspirasi-admin-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    background: #f8eeee;
+    border: 1px solid #eee3e2;
+    border-radius: 10px;
+}
+
+.aspirasi-admin-icon {
+    width: 37px;
+    height: 37px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 9px;
+    background: #f2e4e2;
+    color: #743b49;
+}
+
+.aspirasi-admin-info div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.aspirasi-admin-info span {
+    font-size: 11px;
+    color: #918286;
+}
+
+.aspirasi-admin-info strong {
+    font-size: 13px;
+    color: #4e2632;
+}
+
+.aspirasi-admin-info small {
+    font-size: 11px;
+    color: #918286;
+}
+
+/* =================================
+   MODAL FOOTER
+================================= */
+.aspirasi-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    border-top: 1px solid #eee3e2;
+    padding-top: 19px;
+    margin-top: 23px;
+}
+
+.aspirasi-cancel-btn,
+.aspirasi-save-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.aspirasi-cancel-btn {
+    border: 1px solid #e5d7d7;
+    background: #ffffff;
+    color: #743b49;
+}
+
+.aspirasi-cancel-btn:hover:not(:disabled) {
+    background: #f8eeee;
+}
+
+.aspirasi-save-btn {
+    border: none;
+    background: #743b49;
+    color: #ffffff;
+}
+
+.aspirasi-save-btn:hover:not(:disabled) {
+    background: #4e2632;
+}
+
+.aspirasi-save-btn:disabled,
+.aspirasi-cancel-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =================================
+   RESPONSIVE TABLET
+================================= */
+@media (max-width: 992px) {
+    .aspirasi-table-wrapper {
+        padding: 17px;
+    }
+}
+
+/* =================================
+   RESPONSIVE MOBILE
+================================= */
+@media (max-width: 768px) {
+    .aspirasi-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .aspirasi-header h1 {
+        font-size: 22px;
+    }
+
+    .aspirasi-refresh-btn {
+        width: 100%;
+    }
+
+    .aspirasi-filter {
+        padding: 17px;
+    }
+
+    .aspirasi-filter-content {
+        grid-template-columns: 1fr;
+    }
+
+    .aspirasi-table-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .aspirasi-pagination {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .aspirasi-pagination-actions {
+        width: 100%;
+    }
+
+    .aspirasi-pagination-actions button {
+        flex: 1;
+    }
+
+    .aspirasi-modal {
+        padding: 18px;
+    }
+
+    .aspirasi-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aspirasi-modal-footer {
+        flex-direction: column-reverse;
+    }
+
+    .aspirasi-modal-footer button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 420px) {
+    .aspirasi-heading {
+        align-items: flex-start;
+    }
+
+    .aspirasi-heading-icon {
+        width: 43px;
+        height: 43px;
+    }
+
+    .aspirasi-header h1 {
+        font-size: 19px;
+    }
+
+    .aspirasi-header p {
+        font-size: 12px;
+    }
+
+    .aspirasi-error {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .aspirasi-error button {
+        width: 100%;
+    }
+}
