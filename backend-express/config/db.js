@@ -7,6 +7,7 @@ const pool = new Pool({
     database: process.env.DB_DATABASE,
     user: process.env.DB_USERNAME,
     password: process.env.DB_PASSWORD,
+    ssl: { rejectUnauthorized: false },
 });
 
 pool.on('connect', () => {
